@@ -1,0 +1,60 @@
+{
+  "name": "DB Electro Solutions",
+  "id1": "Geetbets",
+  "id2": "L14973098",
+  "slug": "DB+Electro+Solutions",
+  "url": "https://www.goudengids.be/bedrijf/Geetbets/L14973098/DB+Electro+Solutions/",
+  "email": "dbelectrosolutions@gmail.com",
+  "phone": "+32468185229",
+  "internationalPhone": "+32468185229",
+  "address": "Stwg op Kortenaken 33",
+  "postalCode": "3450",
+  "city": "Geetbets",
+  "vatNumber": "BE0639613842",
+  "foundingDate": "1997-06-04",
+  "employeeCount": "0 of onbekend",
+  "companyStatus": "Actieve dossier",
+  "kboUrl": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=nl&ondernemingsnummer=0639613842",
+  "categories": [
+    "Elektriciens - Installateurs",
+    "Geetbets"
+  ],
+  "openingHours": {
+    "monday": "8:00 - 18:00",
+    "tuesday": "8:00 - 18:00",
+    "wednesday": "8:00 - 18:00",
+    "thursday": "8:00 - 18:00",
+    "friday": "8:00 - 18:00",
+    "saturday": "8:00 - 18:00",
+    "sunday": "Gesloten"
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/dbelectrosolutions/",
+    "instagram": "https://www.instagram.com/db_electro_solutions/"
+  },
+  "headerImage": "https://adserver.fcrmedia.com/www/images/43086a0c7888beb78a8318d1aaf89a65.png",
+  "galleryImages": [
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/466/062/466062379_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/462/508/462508468_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/747/460747771_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/360/460360096_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/452/914/452914450_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/452/914/452914774_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/381/457381588_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/575/460575358_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/362/457362505_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/362/457362529_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/456/733/456733471_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/456/509/456509050_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/455/919/455919193_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/417/798/417798184_coverimage.webp"
+  ],
+  "searchKeyword": "elektriciens",
+  "scrapedAt": "2026-01-24T11:02:12.404Z",
+  "region": "flanders",
+  "preferredLanguage": "dutch",
+  "referenceUrl": "https://www.goudengids.be/bedrijf/Geetbets/L14973098/DB+Electro+Solutions/",
+  "templateId": "D",
+  "seed": 1787944142,
+  "generatedAt": "2026-01-24T21:50:16.772Z"
+}
